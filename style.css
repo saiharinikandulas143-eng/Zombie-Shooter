@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #111 0%, #050505 60%, #000);
+  font-family: system-ui, sans-serif;
+  color: white;
+}
+
+canvas {
+  border-radius: 10px;
+  border: 2px solid #0f0;
+  background: black;
+  box-shadow: 0 0 25px rgba(0,255,0,0.5),
+              0 0 50px rgba(0,255,0,0.3);
+}
+
+/* Settings Panel */
+.panel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(20,20,20,0.95);
+  padding: 20px 30px;
+  border-radius: 12px;
+  border: 2px solid #0f0;
+  box-shadow: 0 0 20px rgba(0,255,0,0.4);
+  width: 260px;
+}
+
+.panel.hidden {
+  display: none;
+}
+
+.panel label {
+  margin-top: 10px;
+  display: block;
+  font-size: 15px;
+}
+
+.panel select,
+.panel input[type=color] {
+  width: 100%;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.panel button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #0f0;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.panel button:hover {
+  background: #5f5;
+}

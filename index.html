@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Zombie Shooter – Survival Edition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- GAME CANVAS -->
+  <canvas id="game" width="800" height="600"></canvas>
+
+
+  <!-- SETTINGS PANEL -->
+  <div id="settingsPanel" class="panel hidden">
+    <h2>Settings</h2>
+
+    <label>Difficulty</label>
+    <select id="difficulty">
+      <option value="normal">Normal</option>
+      <option value="hard">Hard</option>
+      <option value="insane">Insane</option>
+    </select>
+
+    <label>Bullet Color</label>
+    <input type="color" id="bulletColor" value="#ffff00">
+
+    <label>Zombie Color</label>
+    <input type="color" id="zombieColor" value="#00ff44">
+
+    <label>
+      <input type="checkbox" id="outlineToggle" checked>
+      Enable Outlines
+    </label>
+
+    <button id="closeSettings">Close</button>
+  </div>
+
+
+  <!-- SOUND EFFECTS (PRELOAD AUDIO FILES) -->
+  <audio id="sndShoot" src="shoot.mp3" preload="auto"></audio>
+  <audio id="sndEmpty" src="empty.mp3" preload="auto"></audio>
+  <audio id="sndZombieDie" src="zombie_die.mp3" preload="auto"></audio>
+  <audio id="sndHit" src="hit.mp3" preload="auto"></audio>
+  <audio id="sndBG" src="bg.mp3" preload="auto" loop></audio>
+
+
+  <!-- MAIN GAME SCRIPT -->
+  <script src="game.js"></script>
+</body>
+</html>
